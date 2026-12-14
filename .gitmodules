@@ -1,6 +1,3 @@
-[submodule "WiKi-Pouly"]
-	path = WiKi-Pouly
-	url = https://github.com/avarwand/Pouly.wiki.git
 [submodule "WiKi_Pouly"]
 	path = WiKi_Pouly
 	url = https://github.com/avarwand/Pouly.wiki.git
