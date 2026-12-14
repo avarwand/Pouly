@@ -131,7 +131,7 @@ Pouly is provided **"as is"**, without warranty of any kind. Its figures, catego
 ## Code Statistics
 
 Initial Release: December 2026 <br>
-Latest Update: December 2026 (v1.4.3.19)
+Latest Update: December 2026 (v1.4.5.69)
 
 ![Code lines Progression and Complexity Progression](docs/statistics_Codelines_Complexity.svg)
 
