@@ -110,7 +110,13 @@ Projects can therefore be moved, copied, or archived as complete units.
 
 ## Getting Started
 
-1. Download the latest version from the [Pouly Releases](https://github.com/avarwand/Pouly/releases).
+1. The easiest way to install Pouly is through WinGet:
+
+```powershell
+winget install Avarwand.Pouly
+```
+Alternatively, download a release from the [Releases](https://github.com/avarwand/Pouly/releases).
+
 2. Install and start **Pouly**.
 3. Enter your name and your accounts and cards under **Profile**.
 4. Download the export files (CSV, Excel, or PDF) from your banking app or online banking.
