@@ -4,7 +4,10 @@ Avarwand
 
 # Pouly
 
+[![WinGet Package](https://img.shields.io/winget/v/Avarwand.Pouly?style=for-the-badge&logo=windows&logoColor=white&label=WINGET&labelColor=1F1F1F&color=0078D4)](https://winstall.app/apps/Avarwand.Pouly)
+
 </div>
+
 
 **Pouly** is a Windows desktop application for understanding your personal finances in one place.
 
